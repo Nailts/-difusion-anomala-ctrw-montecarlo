@@ -1,0 +1,14 @@
+========================================
+     PARAMETROS DE LA SIMULACION       
+========================================
+Fecha: Wed Jun  3 20:38:32 2026
+
+Regimen: SUPERDIFUSION
+beta: 1.5
+tau: 1 s
+sigma: 1 m
+N_trayectorias: 50000
+N_pasos: 5000
+T_max: 500 s
+Semilla: 12345
+========================================

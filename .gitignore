@@ -1,0 +1,23 @@
+# Archivos compilados y objeto
+*.o
+*.exe
+simulador_ctrw
+obj/
+
+# Archivos de resultados (opcional: si quieres subir los datos comenta esta línea)
+# results/datos/*.txt
+# results/graficos/*.png
+# results/animaciones/*.gif
+
+# Archivos temporales del editor
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Archivos de Python
+__pycache__/
+*.pyc
+
+# Archivos de backup
+*.bak
