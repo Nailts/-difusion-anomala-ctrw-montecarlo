@@ -16,7 +16,9 @@
 | **Programa** | Física |
 | **Facultad** | Ciencias Matemáticas y Naturales |
 | **Autores** | Laura Riaño & Steven Cardenas |
+| **Profesor** | John Hernan Diaz Forero |
 | **Universidad** | Universidad Distrital Francisco José de Caldas |
+
 
 ---
 
